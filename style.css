@@ -43,3 +43,16 @@
     margin: 5px;
 }
 
+.main {
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+    border: 2px solid black;
+}
+
+.main-catalog {
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+    border: 2px solid black;
+}
