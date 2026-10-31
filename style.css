@@ -15,7 +15,7 @@
 .header {
     display: flex;
     flex-direction: column;
-    height: auto;
+    height: 100vh;
     border: 2px solid black;
     margin: 5px;
 }
@@ -29,18 +29,76 @@
     margin: 5px;
 }
 
+.menu {
+    justify-content: space-around;
+    flex: 1;
+}
+
+.menu ul {
+    display: flex;
+    list-style-type: none;
+    gap: 16px;
+}
+
+.hero {
+    flex: 5;
+}
+
 .hero-alignment-container {
+    border: 2px solid black;
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-alignment-container div {
     display: flex;
     flex-direction: column;
     border: 2px solid black;
     margin: 5px;
+    margin-top: 30px;
+    flex-basis: 250px;
+    gap: 10px;
+    padding: 16px;
+}
+
+.hero-alignment-container div > * {
+    margin-left: 16px;
+}
+
+.hero-alignment-container h1 {
+    font-size: 2.5rem;
+}
+
+.hero-alignment-container button {
+    width: 90px;
+    height: 30px;
+    border-radius: 5px;
+    
+    
 }
 
 .hero-image {
     border: 2px solid black;
-    width: 300px;
-    height: 200px;
     margin: 5px;
+    display: flex;
+    flex-direction: row;
+}
+
+.hero-image p {
+    border: 2px solid black;
+    margin: 5px;
+    margin-top: 30px;
+    flex: 1;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-alignment-container, 
+.hero-image {
+    flex: 1;
 }
 
 .main {
