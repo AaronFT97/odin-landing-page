@@ -106,6 +106,7 @@
     flex-direction: column;
     margin: 5px;
     border: 2px solid black;
+    height: auto;
 }
 
 .main-catalog {
@@ -113,4 +114,39 @@
     flex-direction: column;
     margin: 5px;
     border: 2px solid black;
+    height: 100vh;
+}
+
+.main-catalog h2 {
+    flex: 1;
+}
+
+.catalog-main-container {
+    border: 2px solid black;
+    margin: 5px;
+    display: flex;
+    flex: 3;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    
+}
+
+.img-text-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.img-text-container .image {
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.img-text-container .description {
+    width: 150px;
+    border: 2px solid black;
+    text-align: center;
+    margin-top: 5px;
 }
