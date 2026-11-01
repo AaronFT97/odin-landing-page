@@ -150,3 +150,30 @@
     text-align: center;
     margin-top: 5px;
 }
+
+.main-testimonial {
+    height: 100vh;
+    margin: 5px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-testimonial div {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    width: 70%;
+    gap: 30px;
+}
+
+.main-testimonial .par-one {
+    font-size: 1.8rem;
+}
+
+.main-testimonial .par-two {
+    align-self: flex-end;
+    font-size: 1.5rem;
+}
