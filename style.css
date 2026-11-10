@@ -177,3 +177,45 @@
     align-self: flex-end;
     font-size: 1.5rem;
 }
+
+.main-cta {
+    height: 100vh;
+    border: 2px solid black;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.main-cta-two {
+    border: 2px solid black;
+    margin: 2px;
+    flex-basis: 1000px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+
+.cta-container {
+    border: 2px solid black;
+    margin: 2px;
+    flex: 4;
+    
+}
+
+.cta-button-container {
+    border: 2px solid black;
+    margin: 2px;
+    flex: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 200px;
+}
+
+.cta-button-container button {
+    width: 100px;
+    height: 20px;
+}
