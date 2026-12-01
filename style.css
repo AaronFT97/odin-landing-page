@@ -46,7 +46,7 @@ body {
 .menu ul {
     display: flex;
     list-style-type: none;
-    gap: 16px;
+    gap: 32px;
 }
 
 .menu a {
@@ -181,6 +181,7 @@ body {
     margin-top: 5px;
     color: #4c4c4d;
     font-size: 18px;
+    min-height: 300px;
 }
 
 .main-testimonial {
@@ -200,7 +201,7 @@ body {
 }
 
 .main-testimonial .par-one {
-    font-size: 36px;
+    font-size: 72px;
     font-style: italic;
     font-weight: 300;
     color: #1f372b;
@@ -208,7 +209,7 @@ body {
 
 .main-testimonial .par-two {
     align-self: flex-end;
-    font-size: 26px;
+    font-size: 52px;
     font-weight: 900;
     color: #1f372b
 }
